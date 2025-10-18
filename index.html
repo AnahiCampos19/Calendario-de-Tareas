@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calendario de Tareas</h1>
+
+        <!-- Formulario para agregar tarea -->
+        <div id="taskForm">
+            <input type="date" id="taskDate" required>
+            <input type="text" id="taskDescription" placeholder="Descripción de la tarea" required>
+            <button id="addTaskBtn">Agregar Tarea</button>
+        </div>
+
+        <!-- Calendario de tareas -->
+        <h2>Tareas del mes</h2>
+        <div id="calendar"></div>
+
+        <!-- Área de tareas para el día seleccionado -->
+        <div id="taskListContainer">
+            <h3>Tareas del día</h3>
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
